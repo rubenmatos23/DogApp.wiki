@@ -1,13 +1,12 @@
-{
-"user_id": X
-"habit_id": Y,
-"progress": {
-"start_date": "2025-06-02",
-"days": 40,
-"type": 1,
-"value": 20
-}
-}
+
+        "user_id": X
+        "habit_id": Y,
+        "progress": {
+                "start_date": "2025-06-02",
+                "days": 40,
+                "type": 1,
+                "value": 20
+          }
 
 POST:
 
